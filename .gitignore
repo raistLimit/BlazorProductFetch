@@ -1,0 +1,57 @@
+# Build results
+ClientApp/bin/
+ClientApp/obj/
+ServerApp/bin/
+ServerApp/obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio cache
+.vs/
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Logs
+*.log
+
+# NuGet packages
+*.nupkg
+*.snupkg
+packages/
+*.nuget.props
+*.nuget.targets
+
+# Publish output
+wwwroot/dist/
+wwwroot/build/
+publish/
+out/
+
+# Blazor WebAssembly
+ClientApp/wwwroot/_framework/
+ClientApp/wwwroot/_content/
+
+# Rider / JetBrains
+.idea/
+
+# MacOS
+.DS_Store
+
+# Node (if using Tailwind, npm, or bundlers)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Secrets (never commit)
+appsettings.Development.json
+appsettings.Local.json
+*.secret.json
+
+# Azure / Docker
+*.azurePubxml
+docker-compose.override.yml
